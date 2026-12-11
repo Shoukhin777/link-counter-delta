@@ -1,0 +1,28 @@
+# Link Counter Delta
+
+> Compare two interface counter snapshots to calculate traffic rates and detect counter resets.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Two JSON counter snapshots and elapsed seconds
+- Outputs: Counter differences, rates and reset/wrap indicators
+- Example: `python tool.py before.json after.json 2`
+- Limitations: A decreasing counter is not assumed to be traffic; no live interface polling.
+- Topics: ethernet, metrics, network-monitoring, networking, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
