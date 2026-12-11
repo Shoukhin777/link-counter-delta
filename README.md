@@ -4,7 +4,7 @@ Created and owned by Shoukhin.
 
 Compute interface counter deltas and rates from two sanitized snapshots, detecting resets instead of inventing traffic.
 
-## Usage (Python 3.9+)
+## Usage (Python 3.10+)
 
 ```sh
 printf '{"rx_bytes":100}' > before.json
